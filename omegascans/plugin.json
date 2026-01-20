@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "OMEGASCANS",
+    "author": "TUANHAI03",
+    "version": 1,
+    "source": "https://omegascans.org/",
+    "regexp": "(www.)?omegascans.org/series/.*",
+    "description": "Đọc truyện trên trang lxmanga.click",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "comic",
+    "tag" : "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "page":"page.js"
+  }
+}

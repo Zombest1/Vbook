@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "mangadna.com",
+    "author": "TuanHai03",
+    "version": 1,
+    "source": "https://mangadna.com/",
+    "regexp": "(www.)?mangadna.com/manga/(\\d+)/?$",
+    "description": "trang web nước ngoài",
+    "local": "en-us",
+    "language": "javascript",
+    "type": "comic",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "detail": "detail.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
